@@ -1,4 +1,4 @@
-# Hi, I'm Hoang Phuc 👋
+# Hi, I'm Tran Hoang Phuc  👋
 
 I'm an **AI Engineer** focused on building practical, scalable AI systems and exploring applied research.
 
